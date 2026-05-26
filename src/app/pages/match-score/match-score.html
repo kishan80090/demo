@@ -1,0 +1,50 @@
+
+<div class="main">
+    <div class="top">
+
+        <input
+            type="text"
+            [(ngModel)]="value"
+            placeholder="Enter score"
+        />
+
+        <button (click)="addScore()">
+            Click
+        </button>
+
+    </div>
+
+    <div class="container">
+
+        <h2>Run Rate</h2>
+        <label>||</label>
+        <h2>Score</h2>
+        <label>||</label>
+        <h2>Balls</h2>
+        <label>||</label>
+        <h2>Over</h2>
+        <label>||</label>
+        <h2>Remaining Over</h2>
+        <label>||</label>
+        <h2>Total</h2>
+
+    </div>
+
+    <div
+        class="score"
+        *ngFor="let item of scores"
+    >
+        <h1>{{item.runRate}}</h1>
+        <label>||</label>
+        <h1>{{item.score}}</h1>
+        <label>||</label>
+        <h1>{{item.balls}}</h1>
+        <label>||</label>
+        <h1>{{item.over}}</h1>
+        <label>||</label>
+        <h1>{{item.remainingOver}}</h1>
+        <label>||</label>
+        <h1>{{item.total}}</h1>
+
+    </div>
+</div>

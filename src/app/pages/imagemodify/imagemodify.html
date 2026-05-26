@@ -1,0 +1,14 @@
+<div class="main">
+
+    <div class="container">
+
+        <img class="im" src="pic/p1.jpg" (mouseenter)="showImage('pic/p1.jpg')" (mouseleave)="resetImage()">
+        <img class="im" src="pic/p2.jpg" (mouseenter)="showImage('pic/p2.jpg')" (mouseleave)="resetImage()">
+
+    </div>
+
+    <div class="supercontainer">
+        <img class="m" [src]="currentImage">
+    </div>
+
+    </div>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>image</title>
+    <style>
+    .container{
+        display: flex;
+        flex-direction: column;
+        width: 250px;
+        gap: 15px;
+    }
+    .simpleimage{
+        display: flex;
+        flex-direction: row;
+        width: 250px;
+        gap: 15px;
+        height: 300px;
+    }
+    </style>
+</head>
+<body>
+    <div class="simpleimage" >
+    <div class="container">
+    <img src="pic/p1.jpg" alt=".."/>
+    <img src="pic/p2.jpg" alt=".."/>
+    
+    </div>
+    <img src="pic/p1.jpg" alt=".."/>
+
+    </div>
+    <script>
+        function imagemodify(evt){
+           console.log(evt.target.src);
+        }
+    </script>
+</body>
+</html>

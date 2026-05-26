@@ -1,0 +1,47 @@
+.main{
+    padding: 20px;
+}
+
+.top{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+
+input{
+    padding: 10px;
+    width: 250px;
+    font-size: 18px;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.container,
+.score{
+    display: flex;
+    gap: 20px;
+    margin-top: 15px;
+    align-items: center;
+    justify-content: center;
+}
+
+h1,
+h2{
+    width: 130px;
+    text-align: center;
+}
+
+.container{
+    color: blue;
+    padding: 10px;
+}
+
+.score{
+    color: black;
+    padding: 10px;
+}
