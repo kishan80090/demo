@@ -12,7 +12,7 @@ import { CommonModule } from '@angular/common';
 export class MatchScore {
 
   value = '';
-
+  totalOver='0.0';
   scores: any[] = [];
 
   total = 0;
@@ -23,11 +23,14 @@ export class MatchScore {
     if (this.value == '') {
       return;
     }
+    if (Number(this.value)<0) {
+    return;
+  }
 
     let runRate = 0;
     let over: string = '';
     let remainingOver = 20;
-    
+
     if (this.value === 'wd') {
       this.total += 1;
     }
@@ -41,8 +44,8 @@ export class MatchScore {
       }
     }
 
-    
-    over = Math.floor(this.balls / 6) + '.' + (this.balls % 6);
+  over = Math.floor(this.balls / 6) + '.' + (this.balls % 6);
+  this.totalOver = Math.floor(this.balls / 6) +'.' +(this.balls % 6);
 
     if (this.balls > 0) {
       runRate = this.total / (this.balls / 6);
@@ -50,7 +53,7 @@ export class MatchScore {
 
     remainingOver = 20 - (this.balls / 6);
 
-    this.scores.push({
+    this.scores.unshift({
       runRate: runRate.toFixed(2),
       score: this.value,
       balls: this.balls,
@@ -58,7 +61,7 @@ export class MatchScore {
       remainingOver: remainingOver.toFixed(1),
       total: this.total
     });
-
+    
     this.value = '';
   }
 }

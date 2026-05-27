@@ -45,3 +45,11 @@ h2{
     color: black;
     padding: 10px;
 }
+.ov{
+    display: flex;
+    color: rgb(221, 29, 125);
+    gap: 50px;
+}
+.score1{
+    color: blue;
+}
